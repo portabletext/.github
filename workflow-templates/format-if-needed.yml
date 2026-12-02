@@ -11,6 +11,6 @@ permissions:
 
 jobs:
   if-needed:
-    uses: portabletext/.github/.github/workflows/format.yml@daacf7328e445a9f87012356aa337e4d16c2dc3a # main
+    uses: portabletext/.github/.github/workflows/format.yml@1c9dc7c4e76e4a403e17552f546fa22ab7cc1179 # main
     secrets: inherit
 
