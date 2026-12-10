@@ -1,4 +1,7 @@
-![Portable Text logo](https://raw.githubusercontent.com/portabletext/portabletext/master/logo.svg?sanitize=true)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/portabletext/portabletext/master/logo-white.svg">
+  <img alt="Portable Text logo" src="https://raw.githubusercontent.com/portabletext/portabletext/master/logo.svg">
+</picture>
 
 # Portable Text
 
