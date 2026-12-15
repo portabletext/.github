@@ -12,7 +12,7 @@ It is presentation-agnostic and can be extended with custom block types, styles,
 Links:
 - [The Portable Text Editor](https://www.portabletext.org)
 - [Portable Text Editor playground](https://playground.portabletext.org)
-- [Serializers and framework integration](https://www.portabletext.org/integrations/serializers/)
+- [Serializers and framework integration](https://www.portabletext.org/rendering/)
 - [Specification](https://github.com/portabletext/portabletext)
 
 Portable Text is developed and maintained by the team at [Sanity](https://www.sanity.io).
