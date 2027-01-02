@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   release:
-    uses: portabletext/.github/.github/workflows/changesets.yml@daacf7328e445a9f87012356aa337e4d16c2dc3a # main
+    uses: portabletext/.github/.github/workflows/changesets.yml@6fb25ff7c73933a33dbe033ead94ab2a9934983c # main
     permissions:
       contents: read # for checkout
       id-token: write # to enable use of OIDC for npm provenance
